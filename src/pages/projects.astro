@@ -11,7 +11,10 @@ type IconName =
 	| 'swift'
 	| 'graph'
 	| 'microservices'
-	| 'healthcare';
+	| 'healthcare'
+	| 'coder'
+	| 'wiki'
+	| 'gateway';
 
 interface Project {
 	title: string;
@@ -23,6 +26,33 @@ interface Project {
 }
 
 const projects: Project[] = [
+	{
+		title: 'Autonomous Coding Agent Platform',
+		attribution: 'Etiya',
+		year: '2026—',
+		description:
+			'Agents that take work items through planning, coding, testing and code review in isolated sandboxes, running as Rust services on Kubernetes.',
+		tags: ['agents', 'rust', 'sandboxing', 'kubernetes'],
+		icon: 'coder',
+	},
+	{
+		title: 'Codebase Knowledge Store',
+		attribution: 'Etiya',
+		year: '2026—',
+		description:
+			'LLM-generated documentation and a code graph over multi-repo projects, searchable by people and by agents over MCP.',
+		tags: ['rust', 'mcp', 'hybrid-search', 'code-graph'],
+		icon: 'wiki',
+	},
+	{
+		title: 'LLM Gateway',
+		attribution: 'Etiya',
+		year: '2026—',
+		description:
+			'A single OpenAI-compatible entry point to multiple model providers, with access control, cost tracking and guardrails.',
+		tags: ['llm-ops', 'rust', 'guardrails', 'cost-tracking'],
+		icon: 'gateway',
+	},
 	{
 		title: 'Enterprise RAG System',
 		attribution: 'Etiya',

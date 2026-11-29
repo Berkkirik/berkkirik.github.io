@@ -17,7 +17,10 @@ interface Props {
 		| 'swift'
 		| 'graph'
 		| 'microservices'
-		| 'healthcare';
+		| 'healthcare'
+		| 'coder'
+		| 'wiki'
+		| 'gateway';
 }
 
 const { name } = Astro.props;
@@ -104,6 +107,31 @@ const { name } = Astro.props;
 		<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
 			{/* heartbeat / pulse line */}
 			<path d="M 2 12 L 6 12 L 8 7 L 11 17 L 14 9 L 16 12 L 22 12" />
+		</svg>
+	)}
+	{name === 'coder' && (
+		<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+			{/* code brackets + slash */}
+			<path d="M 8 6 L 3 12 L 8 18 M 16 6 L 21 12 L 16 18 M 14 4 L 10 20" />
+		</svg>
+	)}
+
+	{name === 'wiki' && (
+		<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+			{/* open book */}
+			<path d="M 12 6 C 10 4.5, 6 4, 3 5 L 3 19 C 6 18, 10 18.5, 12 20 C 14 18.5, 18 18, 21 19 L 21 5 C 18 4, 14 4.5, 12 6 Z" />
+			<path d="M 12 6 L 12 20" />
+		</svg>
+	)}
+
+	{name === 'gateway' && (
+		<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+			{/* one entry fanning out to three providers */}
+			<circle cx="5" cy="12" r="2" />
+			<circle cx="19" cy="5" r="2" />
+			<circle cx="19" cy="12" r="2" />
+			<circle cx="19" cy="19" r="2" />
+			<path d="M 7 12 L 11 12 M 11 12 L 17 5.5 M 11 12 L 17 12 M 11 12 L 17 18.5" />
 		</svg>
 	)}
 </span>

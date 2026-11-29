@@ -19,8 +19,24 @@ const experience: Job[] = [
 		location: 'Türkiye',
 		period: 'Sep 2025 — present',
 		url: 'https://www.etiya.com/',
-		summary: 'Production LLM and agentic-AI systems on a microservices architecture.',
+		summary:
+			'Production LLM and agentic-AI systems on a microservices architecture: coding agents, codebase knowledge, and the LLM infrastructure under them.',
 		bullets: [
+			{
+				heading: 'Autonomous Coding Agent Platform',
+				body:
+					'Agents that take work items through planning, coding, testing and code review in isolated sandboxes, running as Rust services on Kubernetes.',
+			},
+			{
+				heading: 'Codebase Knowledge Store',
+				body:
+					'LLM-generated documentation and a code graph over multi-repo projects, with hybrid search, available to people and to agents over MCP.',
+			},
+			{
+				heading: 'LLM Gateway',
+				body:
+					'A single OpenAI-compatible entry point to multiple model providers, with access control, cost tracking and guardrails, written in Rust.',
+			},
 			{
 				heading: 'Code-Generation Fine-tuning',
 				body:
@@ -310,7 +326,8 @@ const visibleSocials = SOCIALS.filter((s) => s.label !== 'rss');
 			<h1>Berk Kırık.</h1>
 			<p class="lead">
 				Senior AI Engineer with 5+ years building production AI in microservices —
-				LLMs, RAG, agentic AI, and the Kubernetes infrastructure underneath.
+				coding agents, LLM gateways, RAG, agentic AI, and the Kubernetes
+				infrastructure underneath.
 				Background spans fintech and healthcare.
 			</p>
 			<p style="font-family: var(--font-mono); font-size: 12px; color: var(--ink-faint); text-transform: lowercase; margin-top: 16px;">

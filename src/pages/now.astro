@@ -4,14 +4,17 @@ import Layout from '../layouts/Layout.astro';
 // Edit the constant below and re-deploy whenever you want to update /now.
 // The /now page is a convention from https://nownownow.com — a single page
 // that answers "what are you doing right now?" updated periodically.
-const lastUpdated = '2026-06-08';
+const lastUpdated = '2026-11-30';
 
 const sections = [
 	{
 		heading: 'Working on',
 		items: [
-			'Senior AI Engineer at Etiya — code-generation PEFT/LoRA fine-tuning, multi-tenant NER, the agentic-AI platform on LangGraph + CrewAI, and an enterprise RAG pipeline over 500K+ documents.',
-			'A guardrail system layered over the agentic platform — PII detection, SHAP explainability, and a React / FastAPI / PostgreSQL monitoring app on top.',
+			'Senior AI Engineer at Etiya, building three systems that work together:',
+			'An autonomous coding agent platform — agents that take work items through planning, coding, testing and code review in isolated sandboxes, running as Rust services on Kubernetes.',
+			'A codebase knowledge store — LLM-generated documentation and a code graph over multi-repo projects, searchable by people and by agents over MCP.',
+			'An LLM gateway — a single OpenAI-compatible entry point to multiple model providers, with access control, cost tracking and guardrails.',
+			'Earlier this year: code-generation LoRA fine-tuning, multi-tenant NER, an enterprise RAG pipeline, and a guardrail system for the agentic platform.',
 		],
 	},
 	{
@@ -20,14 +23,14 @@ const sections = [
 			'MSc in Computer Engineering at Ankara University (started Feb 2026).',
 			'Agentic AI patterns — ReAct, Plan-and-Execute, multi-agent orchestration (researcher / analyst / writer / critic), and tool use across LangGraph and CrewAI.',
 			'Recursive Language Models (RLMs) — how recursive calls into LLMs compose, where they help, and where they hit limits.',
-			'AI coding assistants — code-generation fine-tuning, repo-aware completion, and agentic code-review patterns.',
+			'Agentic coding — how to judge what an agent wrote, agentic code review, and safe sandboxed execution.',
 			'Object / information extraction — schema-constrained LLM outputs, document-to-structured-data pipelines, and the path from NER toward fuller information extraction.',
 		],
 	},
 	{
 		heading: 'Writing',
 		items: [
-			'Notes from production: see the latest at /blog/. Slowly.',
+			'Notes from production at /blog/. Latest: "The coding agent is the small part", on why an agent needs a knowledge store and a gateway around it. Slowly.',
 		],
 	},
 	{

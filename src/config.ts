@@ -8,7 +8,7 @@ export const SITE = {
 	brand: 'berk@kirik:~$',
 	author: 'Berk Kırık',
 	description:
-		'Senior AI Engineer building production AI systems — LLM fine-tuning, RAG, NER, agentic AI, and the Kubernetes infrastructure underneath.',
+		'Senior AI Engineer building production AI systems — coding agents, LLM gateways, RAG, NER, agentic AI, and the Kubernetes infrastructure underneath.',
 	url: 'https://berkkirik.github.io',
 	// Path to the resume PDF inside /public.
 	resumePath: '/berk_kirik_cv.pdf',

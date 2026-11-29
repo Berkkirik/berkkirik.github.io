@@ -193,5 +193,16 @@ const articleSchema = article
 				</div>
 			</div>
 		</footer>
+
+		{/* Cloudflare Web Analytics: cookieless page-view counts. Production
+		    builds only, so `astro dev` sessions stay out of the stats. */}
+		{import.meta.env.PROD && (
+			<script
+				is:inline
+				type="module"
+				src="https://static.cloudflareinsights.com/beacon.min.js"
+				data-cf-beacon='{"token": "68e6ffa00b3b461586f0cfd714064d96"}'
+			></script>
+		)}
 	</body>
 </html>
